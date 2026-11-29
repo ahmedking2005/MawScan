@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- iOS design tokens — light theme (unified across Ahmed's apps). -->
 <resources>
-    <color name="primary">#00838F</color>
-    <color name="accent">#FFB300</color>
-    <color name="bg">#0E1517</color>
-    <color name="surface">#1A2629</color>
-    <color name="on_bg">#F0F5F5</color>
-    <color name="on_bg_muted">#93A5A8</color>
-    <color name="launcher_bg">#00838F</color>
+    <color name="primary">#0A84FF</color>
+    <color name="accent">#5E5CE6</color>
+    <color name="bg">#F2F2F7</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_elevated">#F8F8FA</color>
+    <color name="on_bg">#111114</color>
+    <color name="on_bg_muted">#6E6E73</color>
+    <color name="divider">#E5E5EA</color>
+    <color name="glass_bar">#E6FFFFFF</color>
+    <color name="success">#34C759</color>
+    <color name="error">#FF3B30</color>
+    <color name="launcher_bg">#0A84FF</color>
 </resources>

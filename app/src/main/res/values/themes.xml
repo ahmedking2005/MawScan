@@ -4,8 +4,30 @@
         <item name="colorPrimary">@color/primary</item>
         <item name="colorOnPrimary">#FFFFFF</item>
         <item name="colorSecondary">@color/accent</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_bg</item>
         <item name="android:windowBackground">@color/bg</item>
         <item name="android:statusBarColor">@color/bg</item>
         <item name="android:navigationBarColor">@color/bg</item>
+    </style>
+
+    <!-- Full-pill shape for capsule buttons and the floating scan bar. -->
+    <style name="ShapeAppearance.MawScan.Pill" parent="ShapeAppearance.Material3.Corner.Full">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- Primary filled capsule button (iOS style). -->
+    <style name="Widget.MawScan.Button.Pill" parent="Widget.Material3.Button">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.MawScan.Pill</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+
+    <!-- Tonal capsule button on the card surface (iOS grouped-list style). -->
+    <style name="Widget.MawScan.Button.PillTonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.MawScan.Pill</item>
+        <item name="backgroundTint">@color/surface_elevated</item>
+        <item name="android:textColor">@color/on_bg</item>
+        <item name="android:minHeight">44dp</item>
     </style>
 </resources>

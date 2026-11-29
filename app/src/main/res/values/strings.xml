@@ -2,6 +2,7 @@
 <resources>
     <string name="app_name">ماسح المستندات</string>
     <string name="new_document">مستند جديد</string>
+    <string name="scan_new">مسح جديد</string>
     <string name="empty_docs">لا توجد مستندات بعد — صوّر أول ورقة</string>
     <string name="scan_camera">تصوير بالكاميرا</string>
     <string name="pick_gallery">اختيار من المعرض</string>

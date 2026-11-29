@@ -26,16 +26,16 @@ class QuadView @JvmOverloads constructor(context: Context, attrs: AttributeSet? 
     private var dragIndex = -1
 
     private val linePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-        color = Color.rgb(255, 179, 0)
+        color = Color.rgb(10, 132, 255) // iOS blue #0A84FF
         style = Paint.Style.STROKE
         strokeWidth = 4f
     }
     private val handlePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-        color = Color.rgb(255, 179, 0)
+        color = Color.rgb(10, 132, 255) // iOS blue #0A84FF
         style = Paint.Style.FILL
     }
     private val shadePaint = Paint().apply {
-        color = Color.argb(70, 255, 179, 0)
+        color = Color.argb(70, 10, 132, 255)
         style = Paint.Style.FILL
     }
 
