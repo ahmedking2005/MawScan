@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg" android:padding="12dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/exportPdf" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/export_pdf" />
+        <Button android:id="@+id/sharePdf" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/share" />
+    </LinearLayout>
+    <TextView android:id="@+id/emptyText" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center" android:padding="24dp" android:textColor="@color/on_bg_muted" android:visibility="gone" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/list"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+    <Button android:id="@+id/addPage" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/add_page" />
+</LinearLayout>

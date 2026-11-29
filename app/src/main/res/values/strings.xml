@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ماسح المستندات</string>
+    <string name="new_document">مستند جديد</string>
+    <string name="empty_docs">لا توجد مستندات بعد — صوّر أول ورقة</string>
+    <string name="scan_camera">تصوير بالكاميرا</string>
+    <string name="pick_gallery">اختيار من المعرض</string>
+    <string name="doc_name_hint">اسم المستند</string>
+    <string name="create">إنشاء</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete">حذف</string>
+    <string name="save">حفظ</string>
+    <string name="add_page">إضافة صفحة</string>
+    <string name="export_pdf">تصدير PDF</string>
+    <string name="share">مشاركة</string>
+    <string name="pages_count">%1$d صفحة</string>
+    <string name="filter_color">مُحسّن</string>
+    <string name="filter_gray">رمادي</string>
+    <string name="filter_bw">أبيض وأسود</string>
+    <string name="edit_hint">اسحب الزوايا الأربع لتطابق حواف الورقة، ثم احفظ</string>
+    <string name="move_up">نقل لأعلى</string>
+    <string name="move_down">نقل لأسفل</string>
+    <string name="delete_page">حذف الصفحة</string>
+    <string name="delete_doc">حذف المستند</string>
+    <string name="confirm_delete_doc">حذف مستند «%1$s» وكل صفحاته؟</string>
+    <string name="confirm_delete_page">حذف هذه الصفحة؟</string>
+    <string name="exported">تم التصدير إلى مجلد التنزيلات في التطبيق</string>
+    <string name="rotate">تدوير 90°</string>
+</resources>
